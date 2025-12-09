@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sathwik Kongara | Interactive Car Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- LOADING -->
+  <div id="loading-overlay">
+    <div class="loader-circle"></div>
+    <p>Waking up the car...</p>
+  </div>
+
+  <!-- TOP NAV -->
+  <header class="top-bar">
+    <div class="logo">SK</div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#internship">Internship</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+
+      <!-- Resume (updated) -->
+      <a href="SATHWIK_frontend_developer.pdf" target="_blank" class="nav-pill">Resume</a>
+
+      <!-- GitHub (updated) -->
+      <a href="https://github.com/Sathwik58259" target="_blank" class="nav-pill">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <!-- LEFT: content -->
+    <div class="left-column">
+      <!-- HUD -->
+      <div class="hud">
+        <div class="hud-item">
+          <span class="label">Speed</span>
+          <span class="value" id="hud-speed">0 km/h</span>
+        </div>
+        <div class="hud-item">
+          <span class="label">X</span>
+          <span class="value" id="hud-x">0</span>
+        </div>
+        <div class="hud-item">
+          <span class="label">Y</span>
+          <span class="value" id="hud-y">0</span>
+        </div>
+      </div>
+
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <div class="hero-row">
+          <div class="hero-text-block">
+            <h1>Hi, I'm <span class="accent">Sathwik Kongara</span> 👋</h1>
+            <p class="hero-sub">
+              B.Tech Computer Science student at SR University (GPA 9.0), aspiring SDE with a focus on
+              <strong>Frontend Development</strong> and <strong>AI/ML</strong>. I enjoy building interactive web
+              experiences and practical AI projects that feel polished and fun to use.
+            </p>
+            <p class="hero-sub">
+              Drive the car with <strong>Arrow Keys / WASD</strong> inside the right-side track.  
+              When the car slows down on a topic zone, it pops and the page scrolls directly to that section.
+            </p>
+            <ul class="controls">
+              <li>↑ / W — Move Up</li>
+              <li>↓ / S — Move Down</li>
+              <li>← / A — Move Left</li>
+              <li>→ / D — Move Right</li>
+            </ul>
+
+            <div class="hero-cta">
+              <a class="btn-primary" href="SATHWIK_frontend_developer.pdf" target="_blank">Download Resume</a>
+              <a class="btn-ghost" href="https://github.com/Sathwik58259" target="_blank">View GitHub</a>
+            </div>
+          </div>
+
+          <aside class="profile-card">
+            <div class="profile-frame">
+              <img src="sathwik-profile.jpg" alt="Sathwik Kongara" />
+            </div>
+            <div class="profile-meta">
+              <h2>Sathwik Kongara</h2>
+              <p>Frontend Developer • AI/ML Enthusiast</p>
+              <p class="muted">SR University — B.Tech CSE (2022–Present)</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="panel">
+        <div class="panel-inner">
+          <h2>About</h2>
+          <p>
+            I’m a Computer Science student with strong fundamentals in Data Structures, Algorithms, Operating
+            Systems, OOP, and Machine Learning. I love combining <strong>clean frontend UI</strong> with
+            <strong>AI-backed logic</strong> to solve real-world problems — from secure note sharing to
+            life-advice tools powered by LLMs.
+          </p>
+          <p>
+            My recent work includes AI-powered web apps, security-focused projects, and an interactive car
+            portfolio like this one. I enjoy learning by building, iterating quickly, and deploying projects that
+            people can actually use.
+          </p>
+
+          <div class="quick-stats">
+            <div><strong>College:</strong> SR University, B.Tech CSE (9.0 GPA)</div>
+            <div><strong>Interests:</strong> Frontend, ML, Security, Interactive UI</div>
+            <div><strong>Languages:</strong> C, Python, Java, HTML, CSS</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="panel">
+        <div class="panel-inner">
+          <h2>Skills</h2>
+
+          <div class="skills-grid">
+            <div class="skill-block">
+              <h3>Programming</h3>
+              <ul>
+                <li>C, Python, Java</li>
+                <li>HTML, CSS, JavaScript (ES6+)</li>
+                <li>Problem solving & DSA</li>
+              </ul>
+            </div>
+
+            <div class="skill-block">
+              <h3>Web & Backend</h3>
+              <ul>
+                <li>Flask (Python)</li>
+                <li>RESTful APIs (basics)</li>
+                <li>Form handling, sessions, basic auth</li>
+              </ul>
+            </div>
+
+            <div class="skill-block">
+              <h3>Databases & Data</h3>
+              <ul>
+                <li>SQL</li>
+                <li>Data Analytics & Data Science basics</li>
+                <li>Data preprocessing, model evaluation</li>
+              </ul>
+            </div>
+
+            <div class="skill-block">
+              <h3>AI / ML</h3>
+              <ul>
+                <li>Supervised learning: Logistic Regression, Decision Trees</li>
+                <li>Hyperparameter tuning & cross-validation</li>
+                <li>Intro experience with LLMs & prompt engineering</li>
+              </ul>
+            </div>
+
+            <div class="skill-block">
+              <h3>Domain Knowledge</h3>
+              <ul>
+                <li>Machine Learning, Data Science, Data Analytics</li>
+                <li>Full Stack Development fundamentals</li>
+                <li>Network Security basics</li>
+              </ul>
+            </div>
+
+            <div class="skill-block">
+              <h3>Tools</h3>
+              <ul>
+                <li>VS Code, Git & GitHub</li>
+                <li>Jupyter / Colab</li>
+                <li>Linux basics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="panel">
+        <div class="panel-inner">
+          <h2>Projects</h2>
+
+          <article class="project">
+            <h3>Next Move AI — Life Advice Assistant</h3>
+            <p>
+              A full-stack AI-powered web application that takes user data (age, goals, challenges, preferred
+              advisor tone) and generates structured life advice using LLMs and prompt engineering.
+              Implemented with <strong>HTML, CSS, JavaScript, Python, Flask</strong>.
+            </p>
+            <p><strong>Key:</strong> multi-step form, clean UX, and AI-backed responses tailored to user context.</p>
+          </article>
+
+          <article class="project">
+            <h3>Self-Destruct Notes — Encrypted Sharing</h3>
+            <p>
+              A secure web app where users upload sensitive data, encrypt it using a single-password model, set a
+              destruct timer, and share a link. After a configurable time window, the data self-destructs. Built
+              using <strong>HTML, CSS, JavaScript, Flask</strong>.
+            </p>
+            <p><strong>Focus:</strong> simplicity + security + clean UI.</p>
+          </article>
+
+          <article class="project">
+            <h3>Interactive Car Portfolio (This Site)</h3>
+            <p>
+              A portfolio where visitors drive a neon sports car freely around a track. Stopping near topic
+              zones pops the label and auto-scrolls to that section — merging gameplay with navigation.
+            </p>
+            <p><strong>Tech:</strong> vanilla JS physics (velocity, friction), DOM collision detection, smooth scroll.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS (internship removed) -->
+      <section id="achievements" class="panel">
+        <div class="panel-inner">
+          <h2>Achievements</h2>
+          <ul class="achievements-list">
+            <li>
+              <strong>Certificate of Recognition — USG Logistics, SRU-MUN 2024 (Season 2):</strong>
+              recognized for logistics and event coordination at SR University MUN.
+            </li>
+            <li>
+              <strong>Top performer in college coding contests:</strong> multiple hackathon participations and strong problem-solving results.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- NEW: INTERNSHIP SECTION (moved from Achievements) -->
+      <section id="internship" class="panel">
+        <div class="panel-inner">
+          <h2>Internship</h2>
+          <article class="project">
+            <h3>AI/ML Virtual Internship (Jul–Sep 2024)</h3>
+            <p>
+              Completed an AI/ML virtual internship focused on supervised learning. Built and evaluated models such as
+              Logistic Regression and Decision Trees, performed hyperparameter tuning and cross-validation to improve
+              performance and stability. Achieved ~82% accuracy on the primary classification task after iterative tuning.
+            </p>
+            <p><strong>Responsibilities & Highlights:</strong></p>
+            <ul>
+              <li>Data preprocessing and exploratory analysis using pandas and NumPy.</li>
+              <li>Model training, evaluation, and hyperparameter tuning (cross-validation).</li>
+              <li>Reporting results and preparing visualizations for stakeholders.</li>
+              <li>Documented experiments and improved model robustness by feature engineering and parameter selection.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section id="certifications" class="panel">
+        <div class="panel-inner">
+          <h2>Certifications</h2>
+          <ul>
+            <li>
+              <strong>Theory of Computation (NPTEL) — Elite Certification</strong>
+            </li>
+            <li>
+              <strong>Data Structures and Algorithms — HackerRank</strong>
+            </li>
+            <li>
+              <strong>Microsoft Azure AI Fundamentals</strong> — foundational AI + ML concepts on Azure cloud.
+            </li>
+            <li>
+              <strong>CCNA v7: Introduction to Networks & SRWE</strong> — networking, routing, switching, VLANs, IPv4/IPv6 fundamentals.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="panel">
+        <div class="panel-inner">
+          <h2>Contact</h2>
+          <p>
+            I’m open to SDE internships, project collaborations, and interesting AI / web ideas.
+            Use the form below or connect via any social link in the footer.
+          </p>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" />
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required placeholder="you@example.com" />
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me about your project or opportunity..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Send via Gmail</button>
+              <a class="btn-ghost" href="mailto:sathwik45888@gmail.com">Email directly</a>
+            </div>
+          </form>
+
+          <p class="muted">
+            Email: <a href="mailto:sathwik45888@gmail.com">sathwik45888@gmail.com</a> |
+            Phone: <a href="tel:+918125752755">+91-8125752755</a>
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <!-- RIGHT: Track / world -->
+    <div class="right-column">
+      <div class="track-wrapper">
+        <div id="world">
+          <!-- Topic zones -->
+          <div class="track-topic track-topic-top" data-target="#about">About</div>
+          <div class="track-topic track-topic-left" data-target="#skills">Skills</div>
+          <div class="track-topic track-topic-right" data-target="#projects">Projects</div>
+          <div class="track-topic track-topic-internship" data-target="#internship">Internship</div>
+          <div class="track-topic track-topic-bottom-left" data-target="#achievements">Achievements</div>
+          <div class="track-topic track-topic-bottom-right" data-target="#certifications">Certifications</div>
+          <div class="track-topic track-topic-bottom-center" data-target="#contact">Contact</div>
+
+          <!-- Neon Sports Car -->
+          <div id="car" aria-hidden="true">
+            <div class="car-glow"></div>
+            <div class="car-shadow"></div>
+            <div class="car-body">
+              <div class="car-stripe"></div>
+              <div class="car-cabin">
+                <div class="car-window front"></div>
+                <div class="car-window back"></div>
+              </div>
+              <div class="car-headlight left"></div>
+              <div class="car-headlight right"></div>
+              <div class="car-taillight left"></div>
+              <div class="car-taillight right"></div>
+            </div>
+            <div class="car-wheel wheel-front-left"></div>
+            <div class="car-wheel wheel-front-right"></div>
+            <div class="car-wheel wheel-back-left"></div>
+            <div class="car-wheel wheel-back-right"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-text">
+      Built by <strong>Sathwik Kongara</strong> — interactive car portfolio.
+    </p>
+    <div class="social-links">
+
+      <!-- GitHub -->
+      <a href="https://github.com/Sathwik58259" target="_blank" class="social-btn" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/sathwik-kongara-641832283" target="_blank" class="social-btn" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+
+      <!-- Instagram (UPDATED) -->
+      <a href="https://www.instagram.com/sathwik_19_10_/?hl=en" target="_blank" class="social-btn" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <!-- LeetCode (UPDATED) -->
+      <a href="https://leetcode.com/u/Sathwik_Kongara/" target="_blank" class="social-btn" aria-label="LeetCode">
+        <i class="fas fa-code"></i>
+      </a>
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/918125752755" target="_blank" class="social-btn" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <!-- Facebook (placeholder, no link provided) -->
+      <a href="https://www.facebook.com/YOUR_FACEBOOK_ID" target="_blank" class="social-btn" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
